@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Camera, Gift } from 'lucide-react';
+import { Camera, Gift, Heart } from 'lucide-react';
 import giftQR from '@assets/gift_qr_1761218317807.png';
 
 const HashtagGiftsSection = () => {
@@ -17,6 +17,55 @@ const HashtagGiftsSection = () => {
         <div className="absolute bottom-1/4 left-1/4 w-48 h-48 border border-white/30 rounded-full"></div>
       </div>
       <div className="max-w-4xl mx-auto relative z-10 space-y-12">
+        {/* Unplugged Ceremony Section */}
+        <motion.div 
+          className="border border-border rounded-xl p-8 shadow-soft hover-elegant transition-all duration-500 text-center bg-[#0c1d12]"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
+        >
+          <motion.div
+            className="flex justify-center mb-6"
+            initial={{ scale: 0 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 0.5, delay: 0.5, type: "spring" }}
+          >
+            <div className="w-16 h-16 bg-gold/20 rounded-full flex items-center justify-center border-2 border-gold/40">
+              <Heart className="w-8 h-8 text-gold" data-testid="icon-unplugged" />
+            </div>
+          </motion.div>
+
+          <motion.h2 
+            className="font-display italic text-gold mb-4 text-[48px]"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.6 }}
+            data-testid="text-unplugged-title"
+          >
+            Unplugged Ceremony
+          </motion.h2>
+
+          <motion.div
+            className="bg-white/10 border border-gold/30 rounded-xl p-6 max-w-2xl mx-auto"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.7 }}
+          >
+            <p 
+              className="text-lg text-gold-light leading-relaxed"
+              data-testid="text-unplugged-message"
+            >
+              We kindly ask that you turn off your phones and put away cameras during our ceremony.
+              <br />
+              <br />
+              We want you to be fully present with us as we exchange our vows.
+              <br />
+              <br />
+              Our professional photographer will capture every special moment for us to share with you later. 📸
+            </p>
+          </motion.div>
+        </motion.div>
+
         {/* Oh Snap! Section */}
         <motion.div 
           className="border border-border rounded-xl p-8 shadow-soft hover-elegant transition-all duration-500 text-center bg-[#0c1d12]"
