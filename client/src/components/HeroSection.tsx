@@ -22,7 +22,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-[hsl(140,40%,8%)]/70 via-[hsl(140,35%,12%)]/60 to-[hsl(140,40%,8%)]/80"></div>
 
       {/* Content */}
-      <div className="relative z-10 text-center px-8 sm:px-12 lg:px-16 max-w-7xl w-full flex flex-col items-center justify-center">
+      <div className="relative z-10 text-left px-8 sm:px-12 lg:px-16 max-w-7xl w-full">
         <div className="mb-4">
           <h1 className="text-6xl md:text-7xl lg:text-8xl text-[hsl(45,90%,85%)] tracking-wide leading-tight" data-testid="text-main-invitation" style={{ fontFamily: 'Boska, serif', fontWeight: 300 }}>
             {animationsEnabled ? (
@@ -62,7 +62,7 @@ const HeroSection = () => {
         </div>
 
         <div className={`transition-all duration-700 ${(animationsEnabled && showElements) ? 'animate-fade-up opacity-100' : (!animationsEnabled ? 'opacity-100' : 'opacity-0')}`}>
-          <div className="text-center">
+          <div className="text-right">
             <p className="text-3xl sm:text-4xl md:text-5xl text-[hsl(45,90%,85%)] font-light tracking-wider" style={{ fontFamily: 'Boska, serif', fontWeight: 200 }} data-testid="text-date">
               12
               <br />
