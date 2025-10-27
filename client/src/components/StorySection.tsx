@@ -21,21 +21,31 @@ const StorySection = () => {
   const [mousePosition, setMousePosition] = useState<{ [key: number]: { x: number; y: number } }>({});
   const [showFullStoryModal, setShowFullStoryModal] = useState(false);
 
-  const fullStoryText = `It all started with friendship — simple, fun, and full of good laughs. No expectations, no labels, just two people who enjoyed each other's company.
+  const fullStoryText = `It all started with friendship — simple, fun, and full of laughter.
+No expectations, no labels, just two people who genuinely enjoyed each other's company.
+Then one day, out of nowhere, came the question that started it all:
+"Try natin kung magwo-work tayo?"
 
-Then one day, out of nowhere, came the question that started it all: "Try natin kung magwo-work tayo?"
+There was no pressure, no monthsaries or anniversaries, and no love songs needed — only pure effort, constant communication, and a whole lot of understanding.
 
-No pressure, no monsarries and anniversaries, no love songs needed — just pure effort, constant communication, and a whole lot of understanding.
+But here's the plot twist: we were in a long-distance relationship! 😅
+Jayrald was in Camarines Norte, and Lianne was in Antipolo.
+Two different places, but one shared heart.
+As we always say, finding each other was never easy, that's why our wedding is a celebration of that journey.
 
-But plot twist! LDR pala 😅
+There were tough days, moments when we missed each other so much, but we kept going.
+No matter the distance, we always found ways to feel close.
+From random calls and surprise visits to those simple "good morning" and "ingat ka" messages — every little thing became a beautiful part of our story.
 
-Jay from Camarines Norte and Lianne from Antipolo. Two different places, same heartbeat. 💖
+Then came July 22, 2024.
+Jayrald proposed.
+It wasn't your typical "Will you marry me?" moment. Instead, he asked,
+"Pwede ba kitang makasama habang buhay?" 💍
 
-There were times na mahirap, may days na miss mo lang talaga 'yung isa't isa, pero laban lang! Kahit gaano kalayo, we always found ways to make each other feel close. From random calls, surprise visits, to those small "good morning" and "ingat ka" messages — every little thing became part of our big story.
+And on our wedding day, exactly seven years since we first met, here we are — no longer miles apart, but finally side by side.
 
-And now, seven years later, here we are — no longer miles apart, but finally side by side. From "try natin" to "yes, it worked," and now, "this is forever."
-
-Because when love is real, distance is just a test — and ours passed with flying colors. 💫`;
+From "try natin" to "yes, it worked," and now to "this is forever."
+Because when love is real, distance becomes only a test — and our love passed it with flying colors. 💫`;
 
   const storyCards = [
     {

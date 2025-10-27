@@ -16,8 +16,8 @@ const VenueSection = () => {
       mapUrl: 'https://maps.app.goo.gl/cQg4VqGJaz78fuQR9',
       mapEmbed: 'https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Parish+of+Immaculate+Heart+of+Mary&zoom=15',
       description: 'Join us at the Parish of Immaculate Heart of Mary as we exchange our vows and begin our journey together in the presence of God, family, and friends.',
-      details: 'Guest arrival starts at 7:30 AM. The ceremony begins at 8:00 AM. Please arrive early to be seated.',
-      startTime: '8:00 AM'
+      details: 'Guest arrival starts at 3:00 PM. The ceremony begins at 3:30 PM. Please arrive early to be seated.',
+      startTime: '3:30 PM'
     },
     {
       title: 'Reception',
@@ -27,8 +27,8 @@ const VenueSection = () => {
       mapUrl: 'https://maps.app.goo.gl/MuXqn1ZBfMXhP6SY6',
       mapEmbed: 'https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Jamesville+Hotel+and+Resort&zoom=15',
       description: 'Join us at Jamesville Hotel and Resort for our wedding reception. Celebrate with us as we continue our special day with dinner, dancing, and memories.',
-      details: 'Reception follows immediately after the ceremony. Dinner will be served.',
-      startTime: '10:00 AM'
+      details: 'Reception follows after the ceremony. Dinner will be served.',
+      startTime: '6:30 PM'
     }
   ];
 
