@@ -22,11 +22,11 @@ const TimelineCard: React.FC<TimelineCardProps> = ({ timelineEvent, i }) => {
 
     const getEventDescription = (eventName: string): string => {
         const descriptions: Record<string, string> = {
-            "Guest Arrival": "We highly encourage you to arrive 30 minutes before the ceremony starts. Please be seated by 8:00 AM.",
-            "Entourage & Wedding Ceremony": "Witness our vows and the beginning of our journey together as we exchange rings and promises.",
-            "Reception Program": "Join us for heartfelt toasts, special performances, and memorable moments as we celebrate our union.",
-            "Lunch": "Enjoy a delicious meal with family and friends as we share in the joy of this special day.",
-            "A Day to Remember": "Continue the celebration with music, dancing, and creating unforgettable memories together."
+            "Guest Arrival": "We highly encourage you to arrive 30 minutes before the ceremony starts. Please be seated by 3:30 PM.",
+            "Wedding Ceremony": "Witness our vows and the beginning of our journey together as we exchange rings and promises.",
+            "Post Ceremony Pictorial": "Join us for group photos and memorable captures after the ceremony.",
+            "Reception Begins": "Join us for heartfelt toasts, special performances, and memorable moments as we celebrate our union.",
+            "Dinner & Celebration": "Enjoy a delicious meal with family and friends, followed by music, dancing, and creating unforgettable memories together."
         };
         return descriptions[eventName] || "Join us for this special moment in our lives.";
     };
@@ -123,37 +123,37 @@ const container: React.CSSProperties = {
 
 const timelineEvents: TimelineEvent[] = [
     {
-        time: "7:30 AM",
+        time: "3:00 PM",
         event: "Guest Arrival",
         icon: Clock,
         hueA: 40,
         hueB: 40,
     },
     {
-        time: "8:00 AM", 
-        event: "Entourage & Wedding Ceremony",
+        time: "3:30 PM", 
+        event: "Wedding Ceremony",
         icon: Heart,
         hueA: 40,
         hueB: 40,
     },
     {
-        time: "10:00 AM",
-        event: "Reception Program", 
+        time: "4:30 PM",
+        event: "Post Ceremony Pictorial", 
+        icon: Camera,
+        hueA: 40,
+        hueB: 40,
+    },
+    {
+        time: "6:30 PM",
+        event: "Reception Begins",
         icon: Music,
         hueA: 40,
         hueB: 40,
     },
     {
-        time: "12:30 PM",
-        event: "Lunch",
+        time: "7:00 PM",
+        event: "Dinner & Celebration",
         icon: Utensils,
-        hueA: 40,
-        hueB: 40,
-    },
-    {
-        time: "1:00 PM",
-        event: "A Day to Remember",
-        icon: PartyPopper,
         hueA: 40,
         hueB: 40,
     },
